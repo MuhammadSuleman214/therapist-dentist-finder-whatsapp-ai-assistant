@@ -97,6 +97,3 @@ Open `http://localhost:8000/docs` → **POST /whatsapp_ask**
 - `Find dentists near Bahria Town Phase 8, Rawalpindi`
 - `Hello, I'm feeling anxious today`
 
-## Disclaimer
-
-This project is for educational and demonstration purposes only. It is **not** a substitute for licensed mental health professionals or emergency services.
