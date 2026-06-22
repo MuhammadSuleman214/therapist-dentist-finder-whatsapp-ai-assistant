@@ -1,0 +1,6 @@
+TWILIO_ACCOUNT_SID = "your_twilio_account_sid"
+TWILIO_AUTH_TOKEN = "your_twilio_auth_token"
+TWILIO_FROM_NUMBER = "+1234567890"
+EMERGENCY_CONTACT = "+1234567890"
+GROQ_API_KEY = "your_groq_api_key"
+GOOGLE_MAPS_API_KEY = "your_google_maps_api_key"
